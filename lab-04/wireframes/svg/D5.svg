@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="896" viewBox="0 0 1440 896">
+<title>D5 · Підтвердження запису (1440)</title>
+<rect width="1440" height="896" fill="#FFFFFF"/>
+<rect x="0" y="0" width="240" height="896" rx="0" fill="#F5F5F5" stroke="#BDBDBD" stroke-width="1"/>
+<circle cx="44" cy="44" r="20" fill="#E0E0E0" stroke="#757575" stroke-width="1"/>
+<text x="72" y="50" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#212121" text-anchor="start">Pet_Pulse_4</text>
+<rect x="24" y="96" width="192" height="40" rx="6" fill="#424242" stroke="#424242" stroke-width="1"/>
+<rect x="40" y="108" width="16" height="16" rx="3" fill="#E0E0E0" stroke="#757575" stroke-width="1"/>
+<text x="64" y="121" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start">Запис ліків</text>
+<rect x="24" y="144" width="192" height="40" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+<rect x="40" y="156" width="16" height="16" rx="3" fill="#E0E0E0" stroke="#757575" stroke-width="1"/>
+<text x="64" y="169" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="start">Документи</text>
+<rect x="24" y="192" width="192" height="40" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+<rect x="40" y="204" width="16" height="16" rx="3" fill="#E0E0E0" stroke="#757575" stroke-width="1"/>
+<text x="64" y="217" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="start">Нагадування</text>
+<rect x="24" y="240" width="192" height="40" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+<rect x="40" y="252" width="16" height="16" rx="3" fill="#E0E0E0" stroke="#757575" stroke-width="1"/>
+<text x="64" y="265" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="start">Здоров&apos;я та пульс</text>
+<line x1="24" y1="744" x2="216" y2="744" stroke="#BDBDBD" stroke-width="1"/>
+<rect x="24" y="760" width="192" height="40" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1.5"/>
+<text x="120" y="785.04" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">Про застосунок</text>
+<rect x="24" y="808" width="192" height="40" rx="6" fill="#FFFFFF" stroke="#C62828" stroke-width="1.5"/>
+<text x="120" y="833.04" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#C62828" text-anchor="middle">Вихід</text>
+<text x="120" y="872" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8A8A" text-anchor="middle">v1.4.0-wf · ХАІ 2026</text>
+<text x="272" y="62" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#212121" text-anchor="start">Запис до ветеринара</text>
+<rect x="1368" y="32" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<rect x="1378" y="44" width="20" height="2" rx="0" fill="#424242" stroke="none"/>
+<rect x="1378" y="51" width="20" height="2" rx="0" fill="#424242" stroke="none"/>
+<rect x="1378" y="58" width="20" height="2" rx="0" fill="#424242" stroke="none"/>
+<rect x="272" y="88" width="368" height="8" rx="4" fill="#424242" stroke="none"/>
+<text x="272" y="116" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#212121" text-anchor="start">1 · Клініка</text>
+<rect x="656" y="88" width="368" height="8" rx="4" fill="#424242" stroke="none"/>
+<text x="656" y="116" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#212121" text-anchor="start">2 · Дата і час</text>
+<rect x="1040" y="88" width="368" height="8" rx="4" fill="#424242" stroke="none"/>
+<text x="1040" y="116" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#212121" text-anchor="start">3 · Дані тварини</text>
+<rect x="464" y="176" width="752" height="432" rx="8" fill="#FAFAFA" stroke="#BDBDBD" stroke-width="1"/>
+<circle cx="840" cy="240" r="32" fill="#E0E0E0" stroke="#757575" stroke-width="1"/>
+<text x="840" y="250" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#424242" text-anchor="middle">✔</text>
+<text x="840" y="320" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#212121" text-anchor="middle">Запис підтверджено</text>
+<text x="496" y="384" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" text-anchor="start">Клініка</text>
+<text x="640" y="384" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#212121" text-anchor="start">ВетКлініка «Добрий лікар», вул. Сумська, 24</text>
+<text x="496" y="424" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" text-anchor="start">Дата і час</text>
+<text x="640" y="424" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#212121" text-anchor="start">середа, 03.12 · 11:00</text>
+<text x="496" y="464" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" text-anchor="start">Тварина</text>
+<text x="640" y="464" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#212121" text-anchor="start">Бублик (собака)</text>
+<text x="496" y="504" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" text-anchor="start">Власник</text>
+<text x="640" y="504" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#212121" text-anchor="start">Марина К., +380 67 123 45 67</text>
+<text x="840" y="552" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" text-anchor="middle">Нагадування про візит додано в розділ «Нагадування»</text>
+<rect x="720" y="640" width="240" height="40" rx="6" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="840" y="665.04" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">До головного екрана</text>
+</svg>

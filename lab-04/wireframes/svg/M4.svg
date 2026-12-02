@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<title>M4 · Форма «Дані тварини» (390)</title>
+<rect width="390" height="844" fill="#FFFFFF"/>
+<rect x="0" y="0" width="390" height="56" rx="0" fill="#F5F5F5" stroke="#BDBDBD" stroke-width="1"/>
+<rect x="8" y="8" width="40" height="40" rx="6" fill="#FFFFFF" stroke="none"/>
+<text x="28" y="35.2" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="600" fill="#212121" text-anchor="middle">←</text>
+<text x="56" y="35" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#212121" text-anchor="start">Запис до ветеринара</text>
+<rect x="16" y="72" width="108.67" height="8" rx="4" fill="#424242" stroke="none"/>
+<text x="16" y="100" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#212121" text-anchor="start">Клініка</text>
+<rect x="140.67" y="72" width="108.67" height="8" rx="4" fill="#424242" stroke="none"/>
+<text x="140.67" y="100" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#212121" text-anchor="start">Дата і час</text>
+<rect x="265.33" y="72" width="108.67" height="8" rx="4" fill="#424242" stroke="none"/>
+<text x="265.33" y="100" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#212121" text-anchor="start">Дані тварини</text>
+<rect x="16" y="120" width="358" height="56" rx="8" fill="#FAFAFA" stroke="#BDBDBD" stroke-width="1"/>
+<text x="32" y="154" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#212121" text-anchor="start">Добрий лікар · ср 03.12 · 11:00</text>
+<text x="16" y="208" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#212121" text-anchor="start">Кличка тварини *</text>
+<rect x="16" y="216" width="358" height="48" rx="4" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="28" y="245" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Бублик</text>
+<text x="16" y="296" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#212121" text-anchor="start">Вид *</text>
+<rect x="16" y="304" width="171" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<circle cx="36" cy="328" r="8" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="56" y="333" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="start">Кіт</text>
+<rect x="203" y="304" width="171" height="48" rx="6" fill="#FFFFFF" stroke="#424242" stroke-width="2"/>
+<circle cx="223" cy="328" r="8" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<circle cx="223" cy="328" r="4" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="243" y="333" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="start">Собака</text>
+<text x="16" y="384" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#212121" text-anchor="start">Власник *</text>
+<rect x="16" y="392" width="358" height="48" rx="4" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="28" y="421" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Марина К.</text>
+<text x="16" y="472" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#212121" text-anchor="start">Телефон *</text>
+<rect x="16" y="480" width="358" height="48" rx="4" fill="#FFFFFF" stroke="#C62828" stroke-width="2"/>
+<text x="28" y="509" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#212121" text-anchor="start">+380 67 12</text>
+<text x="16" y="548" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#C62828" text-anchor="start">⚠ Номер має містити 10–13 цифр</text>
+<text x="16" y="576" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#212121" text-anchor="start">Скарга (необов&apos;язково)</text>
+<rect x="16" y="584" width="358" height="136" rx="4" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<rect x="28" y="600" width="280" height="8" rx="4" fill="#D6D6D6" stroke="none"/>
+<rect x="28" y="616" width="200" height="8" rx="4" fill="#D6D6D6" stroke="none"/>
+<rect x="0" y="764" width="390" height="80" rx="0" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+<rect x="16" y="780" width="358" height="48" rx="6" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="195" y="809.04" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Записатися</text>
+</svg>

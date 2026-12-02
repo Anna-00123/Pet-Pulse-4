@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<title>M3 · Картка клініки та час (390)</title>
+<rect width="390" height="844" fill="#FFFFFF"/>
+<rect x="0" y="0" width="390" height="56" rx="0" fill="#F5F5F5" stroke="#BDBDBD" stroke-width="1"/>
+<rect x="8" y="8" width="40" height="40" rx="6" fill="#FFFFFF" stroke="none"/>
+<text x="28" y="35.2" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="600" fill="#212121" text-anchor="middle">←</text>
+<text x="56" y="35" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#212121" text-anchor="start">Запис до ветеринара</text>
+<rect x="16" y="72" width="108.67" height="8" rx="4" fill="#424242" stroke="none"/>
+<text x="16" y="100" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#212121" text-anchor="start">Клініка</text>
+<rect x="140.67" y="72" width="108.67" height="8" rx="4" fill="#424242" stroke="none"/>
+<text x="140.67" y="100" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#212121" text-anchor="start">Дата і час</text>
+<rect x="265.33" y="72" width="108.67" height="8" rx="4" fill="#E0E0E0" stroke="none"/>
+<text x="265.33" y="100" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8A8A" text-anchor="start">Дані тварини</text>
+<rect x="16" y="120" width="358" height="104" rx="8" fill="#FAFAFA" stroke="#BDBDBD" stroke-width="1"/>
+<rect x="32" y="136" width="72" height="72" rx="0" fill="#EEEEEE" stroke="#BDBDBD" stroke-width="1"/>
+<line x1="32" y1="136" x2="104" y2="208" stroke="#BDBDBD" stroke-width="1"/>
+<line x1="104" y1="136" x2="32" y2="208" stroke="#BDBDBD" stroke-width="1"/>
+<text x="120" y="160" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#212121" text-anchor="start">ВетКлініка</text>
+<text x="120" y="180" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#212121" text-anchor="start">«Добрий лікар»</text>
+<text x="120" y="204" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8A8A" text-anchor="start">★ 4,9 · 0,4 км · Сумська, 24</text>
+<text x="16" y="256" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#212121" text-anchor="start">Дата прийому</text>
+<rect x="16" y="264" width="358" height="48" rx="4" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="28" y="293" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#212121" text-anchor="start">середа, 03.12</text>
+<path d="M349,285 L354,291 L359,285" fill="none" stroke="#757575" stroke-width="1.5"/>
+<text x="16" y="344" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#212121" text-anchor="start">Час прийому</text>
+<rect x="16" y="352" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="54.75" y="381" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">09:00</text>
+<rect x="109.5" y="352" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="148.25" y="381" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">09:30</text>
+<rect x="203" y="352" width="77.5" height="48" rx="6" fill="#EEEEEE" stroke="#C62828" stroke-width="2"/>
+<text x="241.75" y="381" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#9E9E9E" text-anchor="middle">10:00</text>
+<rect x="296.5" y="352" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="335.25" y="381" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">10:30</text>
+<rect x="16" y="408" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="54.75" y="437" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">11:00</text>
+<rect x="109.5" y="408" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="148.25" y="437" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">11:30</text>
+<rect x="203" y="408" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="241.75" y="437" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">12:00</text>
+<rect x="296.5" y="408" width="77.5" height="48" rx="6" fill="#EEEEEE" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="335.25" y="437" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#9E9E9E" text-anchor="middle">12:30</text>
+<rect x="16" y="464" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="54.75" y="493" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">13:00</text>
+<rect x="109.5" y="464" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="148.25" y="493" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">13:30</text>
+<rect x="203" y="464" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="241.75" y="493" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">14:00</text>
+<rect x="296.5" y="464" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="335.25" y="493" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">14:30</text>
+<rect x="16" y="520" width="77.5" height="48" rx="6" fill="#EEEEEE" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="54.75" y="549" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#9E9E9E" text-anchor="middle">15:00</text>
+<rect x="109.5" y="520" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="148.25" y="549" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">15:30</text>
+<rect x="203" y="520" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="241.75" y="549" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">16:00</text>
+<rect x="296.5" y="520" width="77.5" height="48" rx="6" fill="#FFFFFF" stroke="#757575" stroke-width="1"/>
+<text x="335.25" y="549" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#212121" text-anchor="middle">16:30</text>
+<text x="16" y="616" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#C62828" text-anchor="start">⛔ 10:00 — вже заброньовано</text>
+<text x="16" y="648" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8A8A" text-anchor="start">Ще 8 слотів — прокрутіть нижче</text>
+<rect x="0" y="764" width="390" height="80" rx="0" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+<rect x="16" y="780" width="358" height="48" rx="6" fill="#EEEEEE" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="195" y="809.04" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#9E9E9E" text-anchor="middle">Далі →</text>
+</svg>

@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path="../Pet Pulse 3/.gitattributes" />
+  </Folder>
+  <Project Path="Pet Pulse 4/Pet Pulse 4.csproj" />
+  <Project Path="WireframeGen/WireframeGen.csproj" Id="bf51a534-1bec-4329-a49a-fabd35b65b3f" />
+</Solution>
